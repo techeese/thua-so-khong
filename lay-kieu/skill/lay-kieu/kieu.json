@@ -1,0 +1,2360 @@
+[
+ {
+  "id": "tai-menh",
+  "cau": [
+   "Trăm năm trong cõi người ta,",
+   "Chữ tài chữ mệnh khéo là ghét nhau."
+  ],
+  "canh": "Hai câu mở đầu tác phẩm.",
+  "dung": "Người giỏi mà gặp vận xui; tài năng không đi cùng may mắn; than phận người có tài.",
+  "tags": [
+   "tài năng",
+   "số phận",
+   "xui xẻo",
+   "lận đận",
+   "giỏi mà khổ",
+   "mở đầu",
+   "bất công"
+  ]
+ },
+ {
+  "id": "be-dau",
+  "cau": [
+   "Trải qua một cuộc bể dâu,",
+   "Những điều trông thấy mà đau đớn lòng."
+  ],
+  "canh": "Mở đầu: nhìn đời đổi thay.",
+  "dung": "Vừa trải qua biến cố lớn, thay đổi chóng mặt; nhìn lại một giai đoạn biến động.",
+  "tags": [
+   "biến cố",
+   "thay đổi",
+   "bể dâu",
+   "đau lòng",
+   "nhìn lại",
+   "khủng hoảng",
+   "sóng gió"
+  ]
+ },
+ {
+  "id": "bi-sac-tu-phong",
+  "cau": [
+   "Lạ gì bỉ sắc tư phong,",
+   "Trời xanh quen thói má hồng đánh ghen."
+  ],
+  "canh": "Mở đầu: người đẹp thường bị trời ghen.",
+  "dung": "Người đẹp, người được nhiều thứ lại gặp chuyện không may; được cái này mất cái kia.",
+  "tags": [
+   "người đẹp",
+   "ghen tị",
+   "được cái này mất cái kia",
+   "xui xẻo",
+   "phụ nữ"
+  ]
+ },
+ {
+  "id": "cao-thom",
+  "cau": [
+   "Cảo thơm lần giở trước đèn,",
+   "Phong tình cổ lục còn truyền sử xanh."
+  ],
+  "canh": "Mở đầu: người kể giở sách cũ.",
+  "dung": "Đọc sách, lật lại tài liệu cũ, kể lại chuyện xưa.",
+  "tags": [
+   "đọc sách",
+   "chuyện xưa",
+   "tài liệu",
+   "lịch sử",
+   "kể chuyện",
+   "ôn bài"
+  ]
+ },
+ {
+  "id": "hai-a-to-nga",
+  "cau": [
+   "Đầu lòng hai ả tố nga,",
+   "Thúy Kiều là chị, em là Thúy Vân."
+  ],
+  "canh": "Giới thiệu hai chị em Kiều.",
+  "dung": "Giới thiệu hai chị em gái, hai người đẹp; con đầu lòng là con gái.",
+  "tags": [
+   "chị em",
+   "giới thiệu",
+   "hai con gái",
+   "con đầu lòng",
+   "gia đình"
+  ]
+ },
+ {
+  "id": "muoi-phan-ven-muoi",
+  "cau": [
+   "Mai cốt cách, tuyết tinh thần,",
+   "Mỗi người một vẻ, mười phân vẹn mười."
+  ],
+  "canh": "Tả chung vẻ đẹp hai chị em.",
+  "dung": "Khen hai (hay nhiều) người đều đẹp, đều giỏi theo kiểu riêng; không chê được ai.",
+  "tags": [
+   "khen",
+   "ai cũng đẹp",
+   "mỗi người một vẻ",
+   "hoàn hảo",
+   "so sánh",
+   "điểm mười"
+  ]
+ },
+ {
+  "id": "thuy-van",
+  "cau": [
+   "Vân xem trang trọng khác vời,",
+   "Khuôn trăng đầy đặn, nét ngài nở nang."
+  ],
+  "canh": "Tả Thúy Vân.",
+  "dung": "Khen người có gương mặt phúc hậu, đầy đặn, dáng vẻ đoan trang.",
+  "tags": [
+   "khen",
+   "phúc hậu",
+   "mặt tròn",
+   "đoan trang",
+   "ngoại hình"
+  ]
+ },
+ {
+  "id": "hoa-cuoi-ngoc-thot",
+  "cau": [
+   "Hoa cười ngọc thốt đoan trang,",
+   "Mây thua nước tóc, tuyết nhường màu da."
+  ],
+  "canh": "Tả Thúy Vân.",
+  "dung": "Khen tóc đẹp, da trắng, nụ cười tươi, giọng nói dễ nghe.",
+  "tags": [
+   "khen",
+   "tóc đẹp",
+   "da trắng",
+   "nụ cười",
+   "ngoại hình"
+  ]
+ },
+ {
+  "id": "kieu-sac-sao",
+  "cau": [
+   "Kiều càng sắc sảo mặn mà,",
+   "So bề tài sắc lại là phần hơn."
+  ],
+  "canh": "Tả Thúy Kiều.",
+  "dung": "Người sau hơn người trước; người vừa có tài vừa có sắc; khen ai nổi bật hơn cả.",
+  "tags": [
+   "khen",
+   "sắc sảo",
+   "nổi bật",
+   "hơn hẳn",
+   "tài sắc",
+   "ngoại hình"
+  ]
+ },
+ {
+  "id": "thu-thuy-xuan-son",
+  "cau": [
+   "Làn thu thủy, nét xuân sơn,",
+   "Hoa ghen thua thắm, liễu hờn kém xanh."
+  ],
+  "canh": "Tả đôi mắt, lông mày Kiều.",
+  "dung": "Khen mắt đẹp, đẹp đến thiên nhiên cũng ghen.",
+  "tags": [
+   "khen",
+   "mắt đẹp",
+   "ghen tị",
+   "ngoại hình",
+   "sắc đẹp"
+  ]
+ },
+ {
+  "id": "nghieng-nuoc-nghieng-thanh",
+  "cau": [
+   "Một hai nghiêng nước nghiêng thành,",
+   "Sắc đành đòi một, tài đành họa hai."
+  ],
+  "canh": "Tả Thúy Kiều.",
+  "dung": "Khen người đẹp hiếm có, tài giỏi khó ai bì; 'nhất' về một khoản, 'nhì' không ai dám nhận.",
+  "tags": [
+   "khen",
+   "nghiêng nước nghiêng thành",
+   "hiếm có",
+   "tài giỏi",
+   "xinh đẹp",
+   "crush"
+  ]
+ },
+ {
+  "id": "cap-ke",
+  "cau": [
+   "Phong lưu rất mực hồng quần,",
+   "Xuân xanh xấp xỉ tới tuần cập kê."
+  ],
+  "canh": "Kiều đến tuổi trưởng thành.",
+  "dung": "Con gái đến tuổi lấy chồng, lớn rồi; tuổi mới lớn.",
+  "tags": [
+   "tuổi trưởng thành",
+   "lấy chồng",
+   "lớn rồi",
+   "tuổi xuân",
+   "dậy thì"
+  ]
+ },
+ {
+  "id": "ong-buom-mac-ai",
+  "cau": [
+   "Êm đềm trướng rủ màn che,",
+   "Tường đông ong bướm đi về mặc ai."
+  ],
+  "canh": "Kiều còn khuê các, chưa bận lòng chuyện trai gái.",
+  "dung": "Người chưa để ý chuyện yêu đương, vệ tinh vây quanh cũng mặc kệ; độc thân vui vẻ.",
+  "tags": [
+   "độc thân",
+   "vệ tinh",
+   "mặc kệ",
+   "thờ ơ",
+   "không yêu",
+   "được theo đuổi"
+  ]
+ },
+ {
+  "id": "con-en-dua-thoi",
+  "cau": [
+   "Ngày xuân con én đưa thoi,",
+   "Thiều quang chín chục đã ngoài sáu mươi."
+  ],
+  "canh": "Tả mùa xuân, tiết Thanh minh.",
+  "dung": "Thời gian trôi nhanh; mùa xuân sắp hết; deadline sắp tới; tháng đã trôi qua quá nửa.",
+  "tags": [
+   "thời gian",
+   "trôi nhanh",
+   "mùa xuân",
+   "deadline",
+   "tết",
+   "cuối tháng",
+   "hết năm"
+  ]
+ },
+ {
+  "id": "co-non",
+  "cau": [
+   "Cỏ non xanh tận chân trời,",
+   "Cành lê trắng điểm một vài bông hoa."
+  ],
+  "canh": "Cảnh xuân ngày Thanh minh.",
+  "dung": "Tả cảnh đẹp, cảnh xuân, đồng quê, đi dã ngoại; khoe ảnh phong cảnh.",
+  "tags": [
+   "cảnh đẹp",
+   "mùa xuân",
+   "thiên nhiên",
+   "dã ngoại",
+   "du lịch",
+   "check-in",
+   "hoa"
+  ]
+ },
+ {
+  "id": "no-nuc-yen-anh",
+  "cau": [
+   "Gần xa nô nức yến anh,",
+   "Chị em sắm sửa bộ hành chơi xuân."
+  ],
+  "canh": "Chị em Kiều đi chơi Thanh minh.",
+  "dung": "Rủ nhau đi chơi, đi lễ hội, đi du xuân; hội chị em chuẩn bị đi chơi.",
+  "tags": [
+   "đi chơi",
+   "chị em",
+   "lễ hội",
+   "du xuân",
+   "tụ tập",
+   "sắm sửa",
+   "tết"
+  ]
+ },
+ {
+  "id": "ngua-xe-nhu-nuoc",
+  "cau": [
+   "Dập dìu tài tử giai nhân,",
+   "Ngựa xe như nước áo quần như nêm."
+  ],
+  "canh": "Cảnh hội đạp thanh đông đúc.",
+  "dung": "Chỗ đông người, lễ hội, kẹt xe, sự kiện đông nghịt trai xinh gái đẹp.",
+  "tags": [
+   "đông đúc",
+   "lễ hội",
+   "kẹt xe",
+   "sự kiện",
+   "trai xinh gái đẹp",
+   "chen chúc"
+  ]
+ },
+ {
+  "id": "bong-nga-ve-tay",
+  "cau": [
+   "Tà tà bóng ngả về tây,",
+   "Chị em thơ thẩn dan tay ra về."
+  ],
+  "canh": "Chị em Kiều chơi xuân xong ra về.",
+  "dung": "Chiều tàn, tan cuộc chơi; kết thúc buổi đi chơi, nắm tay nhau về.",
+  "tags": [
+   "chiều tà",
+   "ra về",
+   "tan cuộc",
+   "hoàng hôn",
+   "đi chơi về",
+   "chị em"
+  ]
+ },
+ {
+  "id": "nao-nao-dong-nuoc",
+  "cau": [
+   "Nao nao dòng nước uốn quanh,",
+   "Nhịp cầu nho nhỏ cuối ghềnh bắc ngang."
+  ],
+  "canh": "Cảnh trên đường về sau buổi chơi xuân.",
+  "dung": "Tả cảnh sông nước, cây cầu nhỏ, phong cảnh êm đềm mà man mác.",
+  "tags": [
+   "cảnh đẹp",
+   "sông",
+   "cầu",
+   "phong cảnh",
+   "man mác",
+   "du lịch"
+  ]
+ },
+ {
+  "id": "nam-dat-ben-duong",
+  "cau": [
+   "Sè sè nấm đất bên đường,",
+   "Rầu rầu ngọn cỏ nửa vàng nửa xanh."
+  ],
+  "canh": "Mộ Đạm Tiên không người hương khói.",
+  "dung": "Nơi bị bỏ hoang, không ai chăm; cảnh hiu quạnh, bị lãng quên.",
+  "tags": [
+   "bỏ hoang",
+   "lãng quên",
+   "hiu quạnh",
+   "mộ",
+   "thanh minh",
+   "không ai quan tâm"
+  ]
+ },
+ {
+  "id": "phan-dan-ba",
+  "cau": [
+   "Đau đớn thay phận đàn bà,",
+   "Lời rằng bạc mệnh cũng là lời chung."
+  ],
+  "canh": "Kiều thương Đạm Tiên, cũng là thương mình.",
+  "dung": "Than cho thân phận phụ nữ; nỗi khổ chung của cả giới.",
+  "tags": [
+   "phụ nữ",
+   "thân phận",
+   "bạc mệnh",
+   "than thở",
+   "đồng cảm",
+   "nỗi khổ chung"
+  ]
+ },
+ {
+  "id": "doi-bo-di",
+  "cau": [
+   "Người mà đến thế thì thôi,",
+   "Đời phồn hoa cũng là đời bỏ đi."
+  ],
+  "canh": "Kiều nghe chuyện Đạm Tiên, xót xa.",
+  "dung": "Người từng nổi tiếng, giàu sang mà kết cục buồn; hào nhoáng rồi cũng thành vô nghĩa.",
+  "tags": [
+   "phù hoa",
+   "hào nhoáng",
+   "vô nghĩa",
+   "tiếc",
+   "kết cục buồn",
+   "thôi rồi"
+  ]
+ },
+ {
+  "id": "gap-go-lam-chi",
+  "cau": [
+   "Người đâu gặp gỡ làm chi,",
+   "Trăm năm biết có duyên gì hay không?"
+  ],
+  "canh": "Kiều bâng khuâng sau lần đầu gặp Kim Trọng.",
+  "dung": "Vừa gặp một người làm mình bận lòng, không biết có duyên không; crush mới gặp.",
+  "tags": [
+   "crush",
+   "mới gặp",
+   "bâng khuâng",
+   "duyên",
+   "tình yêu",
+   "tương tư",
+   "hẹn hò"
+  ]
+ },
+ {
+  "id": "tinh-trong-nhu-da",
+  "cau": [
+   "Người quốc sắc, kẻ thiên tài,",
+   "Tình trong như đã, mặt ngoài còn e."
+  ],
+  "canh": "Kiều và Kim Trọng gặp nhau lần đầu.",
+  "dung": "Hai người thích nhau rồi mà còn ngại, chưa ai nói ra; thả thính mà chưa tỏ tình.",
+  "tags": [
+   "crush",
+   "thích nhau",
+   "ngại ngùng",
+   "chưa tỏ tình",
+   "thả thính",
+   "tình yêu",
+   "e thẹn"
+  ]
+ },
+ {
+  "id": "chap-chon",
+  "cau": [
+   "Chập chờn cơn tỉnh cơn mê,",
+   "Rốn ngồi chẳng tiện, dứt về chỉn khôn."
+  ],
+  "canh": "Kim–Kiều lưu luyến lúc chia tay buổi đầu.",
+  "dung": "Muốn ở lại thì ngại, muốn về thì không nỡ; lưu luyến chưa muốn chia tay.",
+  "tags": [
+   "lưu luyến",
+   "không nỡ về",
+   "ngại",
+   "hẹn hò",
+   "chia tay",
+   "phân vân"
+  ]
+ },
+ {
+  "id": "mot-minh-bong-nga",
+  "cau": [
+   "Một mình lặng ngắm bóng nga,",
+   "Rộn đường gần với nỗi xa bời bời."
+  ],
+  "canh": "Kiều thao thức đêm sau hội xuân.",
+  "dung": "Đêm một mình ngắm trăng, suy nghĩ ngổn ngang; mất ngủ vì nhớ ai.",
+  "tags": [
+   "mất ngủ",
+   "một mình",
+   "ngắm trăng",
+   "suy nghĩ",
+   "tương tư",
+   "nhớ"
+  ]
+ },
+ {
+  "id": "kim-trong-ngua",
+  "cau": [
+   "Tuyết in sắc ngựa câu giòn,",
+   "Cỏ pha màu áo nhuộm non da trời."
+  ],
+  "canh": "Kim Trọng xuất hiện.",
+  "dung": "Chàng trai phong độ xuất hiện, xe xịn áo đẹp; 'bạch mã hoàng tử'.",
+  "tags": [
+   "đẹp trai",
+   "phong độ",
+   "xe đẹp",
+   "xuất hiện",
+   "hoàng tử",
+   "outfit"
+  ]
+ },
+ {
+  "id": "hai-kieu-ne-hoa",
+  "cau": [
+   "Chàng Vương quen mặt ra chào,",
+   "Hai Kiều e lệ nép vào dưới hoa."
+  ],
+  "canh": "Kim Trọng gặp chị em Kiều.",
+  "dung": "Gặp trai lạ, hai chị em ngại ngùng nép sau; người quen giới thiệu làm quen.",
+  "tags": [
+   "làm quen",
+   "e thẹn",
+   "ngại ngùng",
+   "giới thiệu",
+   "gặp mặt"
+  ]
+ },
+ {
+  "id": "nen-phu-hau",
+  "cau": [
+   "Nền phú hậu, bậc tài danh,",
+   "Văn chương nết đất, thông minh tính trời."
+  ],
+  "canh": "Giới thiệu Kim Trọng.",
+  "dung": "Khen người con nhà giàu mà giỏi, thông minh bẩm sinh, học giỏi văn hay.",
+  "tags": [
+   "khen",
+   "nhà giàu",
+   "tài giỏi",
+   "thông minh",
+   "học giỏi",
+   "con nhà"
+  ]
+ },
+ {
+  "id": "gan-ma-xa",
+  "cau": [
+   "Gác kinh viện sách đôi nơi,",
+   "Trong gang tấc lại gấp mười quan san."
+  ],
+  "canh": "Kim Trọng dọn đến gần nhà Kiều mà chưa gặp được.",
+  "dung": "Ở gần mà không gặp được; ngồi cùng phòng mà như xa cách; nhắn tin cạnh nhau mà không dám nói.",
+  "tags": [
+   "gần mà xa",
+   "hàng xóm",
+   "không gặp được",
+   "crush",
+   "cách trở",
+   "cùng công ty"
+  ]
+ },
+ {
+  "id": "vi-hoa-tim-hoa",
+  "cau": [
+   "Nàng rằng: Khoảng vắng đêm trường,",
+   "Vì hoa nên phải đánh đường tìm hoa."
+  ],
+  "canh": "Kiều một mình sang gặp Kim Trọng.",
+  "dung": "Chủ động đi tìm người mình thương; vì người mà vượt đường xa.",
+  "tags": [
+   "chủ động",
+   "đi tìm",
+   "hẹn hò",
+   "tình yêu",
+   "đêm khuya",
+   "vượt khó"
+  ]
+ },
+ {
+  "id": "ro-mat-doi-ta",
+  "cau": [
+   "Bây giờ rõ mặt đôi ta,",
+   "Biết đâu rồi nữa chẳng là chiêm bao?"
+  ],
+  "canh": "Kim–Kiều gặp riêng lần đầu.",
+  "dung": "Gặp được người mong đợi, hạnh phúc đến ngỡ như mơ; sợ niềm vui không bền.",
+  "tags": [
+   "như mơ",
+   "hạnh phúc",
+   "gặp lại",
+   "không tin nổi",
+   "tình yêu",
+   "hẹn hò"
+  ]
+ },
+ {
+  "id": "cua-tin",
+  "cau": [
+   "Rằng: Trăm năm cũng từ đây,",
+   "Của tin gọi một chút này làm ghi."
+  ],
+  "canh": "Kim Trọng trao kỷ vật cho Kiều.",
+  "dung": "Tặng quà làm tin, tặng nhẫn, đánh dấu mối quan hệ nghiêm túc.",
+  "tags": [
+   "tặng quà",
+   "kỷ vật",
+   "của tin",
+   "đính ước",
+   "cầu hôn",
+   "nhẫn",
+   "quà"
+  ]
+ },
+ {
+  "id": "mot-chu-dong",
+  "cau": [
+   "Vầng trăng vằng vặc giữa trời,",
+   "Đinh ninh hai miệng một lời song song.",
+   "Tóc tơ căn vặn tấc lòng,",
+   "Trăm năm tạc một chữ đồng đến xương."
+  ],
+  "canh": "Kim–Kiều thề nguyền dưới trăng.",
+  "dung": "Thề hẹn, cam kết lâu dài; cưới hỏi, kỷ niệm ngày cưới; hứa một lòng với nhau.",
+  "tags": [
+   "thề",
+   "hứa",
+   "cam kết",
+   "cưới",
+   "đám cưới",
+   "kỷ niệm",
+   "chung thủy",
+   "tình yêu"
+  ]
+ },
+ {
+  "id": "trong-nhu-tieng-hac",
+  "cau": [
+   "Trong như tiếng hạc bay qua,",
+   "Đục như tiếng suối mới sa nửa vời."
+  ],
+  "canh": "Kiều đánh đàn cho Kim Trọng nghe.",
+  "dung": "Khen tiếng đàn, giọng hát, âm nhạc có cả trong lẫn trầm.",
+  "tags": [
+   "âm nhạc",
+   "đàn",
+   "giọng hát",
+   "khen",
+   "hòa nhạc",
+   "karaoke"
+  ]
+ },
+ {
+  "id": "tieng-khoan-tieng-mau",
+  "cau": [
+   "Tiếng khoan như gió thoảng ngoài,",
+   "Tiếng mau sầm sập như trời đổ mưa."
+  ],
+  "canh": "Kiều đánh đàn cho Kim Trọng nghe.",
+  "dung": "Tả bản nhạc lúc nhẹ lúc dồn; tiếng gõ phím, tiếng mưa rào; nhịp độ lúc chậm lúc nhanh.",
+  "tags": [
+   "âm nhạc",
+   "đàn",
+   "mưa",
+   "nhịp điệu",
+   "gõ phím",
+   "ồn ào"
+  ]
+ },
+ {
+  "id": "hay-thi-that-la-hay",
+  "cau": [
+   "Rằng: Hay thì thật là hay,",
+   "Nghe ra ngậm đắng nuốt cay thế nào!"
+  ],
+  "canh": "Kim Trọng nghe khúc Bạc mệnh của Kiều.",
+  "dung": "Nhận xét một tác phẩm hay nhưng buồn quá; khen mà còn chút băn khoăn; hay mà nghe đau lòng.",
+  "tags": [
+   "nhận xét",
+   "góp ý",
+   "hay nhưng buồn",
+   "tác phẩm",
+   "khen",
+   "phê bình",
+   "feedback"
+  ]
+ },
+ {
+  "id": "mot-ngay-la-thoi",
+  "cau": [
+   "Một ngày lạ thói sai nha,",
+   "Làm cho khốc hại chẳng qua vì tiền."
+  ],
+  "canh": "Nhà Kiều bị vu oan, sai nha đến nhũng nhiễu.",
+  "dung": "Bị hạch sách, nhũng nhiễu, 'hành' để vòi tiền; chuyện gì rốt cuộc cũng vì tiền.",
+  "tags": [
+   "tiền",
+   "nhũng nhiễu",
+   "hối lộ",
+   "hạch sách",
+   "vì tiền",
+   "thủ tục",
+   "quan liêu",
+   "bị hành"
+  ]
+ },
+ {
+  "id": "ben-tinh-ben-hieu",
+  "cau": [
+   "Duyên hội ngộ, đức cù lao,",
+   "Bên tình bên hiếu, bên nào nặng hơn?"
+  ],
+  "canh": "Kiều phải chọn giữa tình yêu và cứu cha.",
+  "dung": "Phải chọn giữa người yêu và gia đình; khó xử giữa hai bên đều quan trọng.",
+  "tags": [
+   "khó xử",
+   "lựa chọn",
+   "tình yêu",
+   "gia đình",
+   "hiếu thảo",
+   "bố mẹ",
+   "phân vân",
+   "hy sinh"
+  ]
+ },
+ {
+  "id": "den-on-sinh-thanh",
+  "cau": [
+   "Để lời thệ hải minh sơn,",
+   "Làm con trước phải đền ơn sinh thành."
+  ],
+  "canh": "Kiều quyết bán mình chuộc cha.",
+  "dung": "Đặt gia đình lên trước chuyện riêng; hy sinh vì bố mẹ; báo hiếu.",
+  "tags": [
+   "hiếu thảo",
+   "hy sinh",
+   "bố mẹ",
+   "báo hiếu",
+   "gia đình",
+   "gác chuyện riêng"
+  ]
+ },
+ {
+  "id": "lieu-dem-tac-co",
+  "cau": [
+   "Hạt mưa sá nghĩ phận hèn,",
+   "Liều đem tấc cỏ quyết đền ba xuân."
+  ],
+  "canh": "Kiều quyết bán mình chuộc cha.",
+  "dung": "Quyết hy sinh bản thân để đền đáp công ơn; liều mình vì người thân.",
+  "tags": [
+   "hy sinh",
+   "liều",
+   "đền ơn",
+   "hiếu thảo",
+   "quyết tâm"
+  ]
+ },
+ {
+  "id": "ma-giam-sinh",
+  "cau": [
+   "Quá niên trạc ngoại tứ tuần,",
+   "Mày râu nhẵn nhụi, áo quần bảnh bao."
+  ],
+  "canh": "Mã Giám Sinh đến hỏi mua Kiều.",
+  "dung": "Tả người ngoài bốn mươi mà chải chuốt, ăn diện; trung niên bảnh bao đi 'tán gái'.",
+  "tags": [
+   "trung niên",
+   "bảnh bao",
+   "ăn diện",
+   "ngoài bốn mươi",
+   "chải chuốt",
+   "sugar daddy"
+  ]
+ },
+ {
+  "id": "hoi-ten-hoi-que",
+  "cau": [
+   "Hỏi tên, rằng: Mã Giám Sinh,",
+   "Hỏi quê, rằng: Huyện Lâm Thanh cũng gần."
+  ],
+  "canh": "Mã Giám Sinh trả lời mối lái.",
+  "dung": "Ai đó trả lời cộc lốc, hỏi gì đáp nấy; giới thiệu bản thân kiểu chiếu lệ; phỏng vấn nhạt.",
+  "tags": [
+   "cộc lốc",
+   "trả lời ngắn",
+   "giới thiệu bản thân",
+   "phỏng vấn",
+   "hẹn hò",
+   "nhạt"
+  ]
+ },
+ {
+  "id": "ghe-tren-ngoi-tot",
+  "cau": [
+   "Ghế trên ngồi tót sỗ sàng,",
+   "Buồng trong mối đã giục nàng kíp ra."
+  ],
+  "canh": "Mã Giám Sinh ngồi chễm chệ chờ xem mặt Kiều.",
+  "dung": "Ai đó vô duyên, tự tiện chiếm chỗ ngồi sang, không biết phép lịch sự; khách ngồi chễm chệ.",
+  "tags": [
+   "vô duyên",
+   "sỗ sàng",
+   "tự tiện",
+   "chiếm chỗ",
+   "bất lịch sự",
+   "khách"
+  ]
+ },
+ {
+  "id": "net-buon-nhu-cuc",
+  "cau": [
+   "Mối càng vén tóc bắt tay,",
+   "Nét buồn như cúc, điệu gầy như mai."
+  ],
+  "canh": "Kiều bị đưa ra cho Mã Giám Sinh xem mặt.",
+  "dung": "Người buồn bã, gầy gò, héo hon; bị 'trưng ra' cho người khác đánh giá.",
+  "tags": [
+   "buồn",
+   "gầy",
+   "héo hon",
+   "xem mặt",
+   "bị đánh giá"
+  ]
+ },
+ {
+  "id": "can-sac-can-tai",
+  "cau": [
+   "Đắn đo cân sắc cân tài,",
+   "Ép cung cầm nguyệt, thử bài quạt thơ."
+  ],
+  "canh": "Mã Giám Sinh thử tài Kiều.",
+  "dung": "Bị kiểm tra, phỏng vấn, test đủ kiểu trước khi nhận; nhà tuyển dụng cân nhắc kỹ.",
+  "tags": [
+   "phỏng vấn",
+   "kiểm tra",
+   "test",
+   "tuyển dụng",
+   "đánh giá",
+   "thi cử",
+   "cân nhắc"
+  ]
+ },
+ {
+  "id": "co-ke-bot-mot",
+  "cau": [
+   "Cò kè bớt một thêm hai,",
+   "Giờ lâu ngã giá vâng ngoài bốn trăm."
+  ],
+  "canh": "Mã Giám Sinh mặc cả giá mua Kiều.",
+  "dung": "Mặc cả, trả giá, đàm phán lương; kỳ kèo mãi mới chốt.",
+  "tags": [
+   "mặc cả",
+   "trả giá",
+   "đàm phán",
+   "deal lương",
+   "chốt giá",
+   "mua bán",
+   "tiền",
+   "kỳ kèo"
+  ]
+ },
+ {
+  "id": "doi-trang-thay-den",
+  "cau": [
+   "Trong tay đã sẵn đồng tiền,",
+   "Dầu lòng đổi trắng thay đen khó gì."
+  ],
+  "canh": "Lời bàn về sức mạnh đồng tiền quanh vụ án nhà Kiều.",
+  "dung": "Có tiền là làm được mọi thứ, kể cả chuyện trái; tiền đổi trắng thay đen.",
+  "tags": [
+   "tiền",
+   "quyền lực",
+   "đổi trắng thay đen",
+   "hối lộ",
+   "bất công",
+   "có tiền"
+  ]
+ },
+ {
+  "id": "trao-duyen-cay-em",
+  "cau": [
+   "Cậy em em có chịu lời,",
+   "Ngồi lên cho chị lạy rồi sẽ thưa."
+  ],
+  "canh": "Kiều trao duyên cho Thúy Vân.",
+  "dung": "Nhờ vả chuyện hệ trọng, rất khó mở lời; nhờ em/đồng nghiệp gánh giúp việc lớn; bàn giao.",
+  "tags": [
+   "nhờ vả",
+   "bàn giao",
+   "nhờ em",
+   "khó mở lời",
+   "năn nỉ",
+   "gánh giúp",
+   "trao duyên"
+  ]
+ },
+ {
+  "id": "dut-ganh-tuong-tu",
+  "cau": [
+   "Giữa đường đứt gánh tương tư,",
+   "Keo loan chắp mối tơ thừa mặc em."
+  ],
+  "canh": "Kiều trao duyên cho Thúy Vân.",
+  "dung": "Bỏ dở giữa chừng, nhờ người khác làm tiếp; bàn giao dự án đang dở; chia tay giữa chừng.",
+  "tags": [
+   "bỏ dở",
+   "bàn giao",
+   "giữa chừng",
+   "chia tay",
+   "nghỉ việc",
+   "nhờ người làm tiếp"
+  ]
+ },
+ {
+  "id": "ngay-xuan-con-dai",
+  "cau": [
+   "Ngày xuân em hãy còn dài,",
+   "Xót tình máu mủ thay lời nước non."
+  ],
+  "canh": "Kiều trao duyên cho Thúy Vân.",
+  "dung": "Khuyên người trẻ còn nhiều thời gian; nhờ người thân nhận thay trách nhiệm.",
+  "tags": [
+   "tuổi trẻ",
+   "còn thời gian",
+   "em út",
+   "máu mủ",
+   "khuyên nhủ",
+   "nhờ vả"
+  ]
+ },
+ {
+  "id": "cua-chung",
+  "cau": [
+   "Chiếc vành với bức tờ mây,",
+   "Duyên này thì giữ, vật này của chung."
+  ],
+  "canh": "Kiều trao kỷ vật cho Thúy Vân.",
+  "dung": "Trao lại đồ vật nhưng vẫn muốn giữ phần mình; 'của chung' nhưng lòng còn tiếc.",
+  "tags": [
+   "kỷ vật",
+   "của chung",
+   "trao lại",
+   "bàn giao",
+   "tiếc",
+   "đồ dùng chung"
+  ]
+ },
+ {
+  "id": "tram-gay-guong-tan",
+  "cau": [
+   "Bây giờ trâm gãy gương tan,",
+   "Kể làm sao xiết muôn vàn ái ân."
+  ],
+  "canh": "Kiều trao duyên, tiếc mối tình tan vỡ.",
+  "dung": "Tình tan vỡ, chia tay, đổ vỡ không hàn gắn được; mất đồ quý.",
+  "tags": [
+   "chia tay",
+   "tan vỡ",
+   "thất tình",
+   "đổ vỡ",
+   "hết rồi",
+   "vỡ"
+  ]
+ },
+ {
+  "id": "kim-lang",
+  "cau": [
+   "Ôi Kim Lang! Hỡi Kim Lang!",
+   "Thôi thôi thiếp đã phụ chàng từ đây!"
+  ],
+  "canh": "Kiều khóc gọi Kim Trọng khi trao duyên.",
+  "dung": "Than thở vì phải phụ lòng ai đó, lỡ hẹn; bể kèo; than thở kiểu kịch tính hài hước.",
+  "tags": [
+   "phụ lòng",
+   "lỡ hẹn",
+   "bể kèo",
+   "xin lỗi",
+   "than thở",
+   "chia tay",
+   "cho leo cây"
+  ]
+ },
+ {
+  "id": "tram-nghin-gui-lay",
+  "cau": [
+   "Trăm nghìn gửi lạy tình quân,",
+   "Tơ duyên ngắn ngủi có ngần ấy thôi!"
+  ],
+  "canh": "Kiều trao duyên.",
+  "dung": "Mối tình, mối quan hệ ngắn ngủi; lời chào tạm biệt tiếc nuối.",
+  "tags": [
+   "ngắn ngủi",
+   "tạm biệt",
+   "chia tay",
+   "tiếc nuối",
+   "tình yêu"
+  ]
+ },
+ {
+  "id": "lau-ngung-bich",
+  "cau": [
+   "Trước lầu Ngưng Bích khóa xuân,",
+   "Vẻ non xa, tấm trăng gần ở chung."
+  ],
+  "canh": "Kiều bị giam lỏng ở lầu Ngưng Bích.",
+  "dung": "Bị nhốt, cách ly, ở nhà một mình; bị 'giam lỏng' ở phòng trọ, cô đơn.",
+  "tags": [
+   "cách ly",
+   "ở nhà",
+   "bị nhốt",
+   "một mình",
+   "cô đơn",
+   "lockdown",
+   "phòng trọ"
+  ]
+ },
+ {
+  "id": "bon-be-bat-ngat",
+  "cau": [
+   "Bốn bề bát ngát xa trông,",
+   "Cát vàng cồn nọ, bụi hồng dặm kia."
+  ],
+  "canh": "Kiều ở lầu Ngưng Bích nhìn ra xa.",
+  "dung": "Nhìn ra xung quanh mênh mông trống trải; đứng trên cao ngắm cảnh mà thấy lạc lõng.",
+  "tags": [
+   "mênh mông",
+   "trống trải",
+   "lạc lõng",
+   "ngắm cảnh",
+   "cô đơn",
+   "sân thượng"
+  ]
+ },
+ {
+  "id": "may-som-den-khuya",
+  "cau": [
+   "Bẽ bàng mây sớm đèn khuya,",
+   "Nửa tình nửa cảnh như chia tấm lòng."
+  ],
+  "canh": "Kiều ở lầu Ngưng Bích.",
+  "dung": "Sớm khuya lủi thủi một mình; làm việc từ sáng tới khuya; lòng dạ rối bời.",
+  "tags": [
+   "cô đơn",
+   "sớm khuya",
+   "làm đêm",
+   "OT",
+   "chán",
+   "một mình",
+   "rối bời"
+  ]
+ },
+ {
+  "id": "tuong-nguoi-duoi-nguyet",
+  "cau": [
+   "Tưởng người dưới nguyệt chén đồng,",
+   "Tin sương luống những rày trông mai chờ."
+  ],
+  "canh": "Kiều nhớ Kim Trọng ở lầu Ngưng Bích.",
+  "dung": "Ngóng tin người yêu, chờ tin nhắn; ngày nào cũng trông.",
+  "tags": [
+   "chờ đợi",
+   "nhớ",
+   "ngóng tin",
+   "chờ tin nhắn",
+   "yêu xa",
+   "tương tư",
+   "seen không rep"
+  ]
+ },
+ {
+  "id": "tua-cua-hom-mai",
+  "cau": [
+   "Xót người tựa cửa hôm mai,",
+   "Quạt nồng ấp lạnh những ai đó giờ?"
+  ],
+  "canh": "Kiều nhớ cha mẹ.",
+  "dung": "Xa nhà nhớ bố mẹ, lo không ai chăm sóc bố mẹ; con đi làm xa.",
+  "tags": [
+   "nhớ nhà",
+   "bố mẹ",
+   "xa nhà",
+   "hiếu thảo",
+   "đi làm xa",
+   "du học"
+  ]
+ },
+ {
+  "id": "goc-tu",
+  "cau": [
+   "Sân Lai cách mấy nắng mưa,",
+   "Có khi gốc tử đã vừa người ôm."
+  ],
+  "canh": "Kiều nhớ cha mẹ.",
+  "dung": "Xa nhà lâu năm, lo bố mẹ đã già; lâu rồi chưa về quê.",
+  "tags": [
+   "nhớ nhà",
+   "bố mẹ già",
+   "xa quê",
+   "lâu chưa về",
+   "thời gian",
+   "hiếu thảo"
+  ]
+ },
+ {
+  "id": "buon-trong-cua-be",
+  "cau": [
+   "Buồn trông cửa bể chiều hôm,",
+   "Thuyền ai thấp thoáng cánh buồm xa xa?"
+  ],
+  "canh": "Kiều ở lầu Ngưng Bích (đoạn 'buồn trông').",
+  "dung": "Chiều buồn nhìn xa xăm; đi biển mà tâm trạng; ngóng chờ vô vọng.",
+  "tags": [
+   "buồn",
+   "biển",
+   "chiều",
+   "ngóng",
+   "xa xăm",
+   "tâm trạng",
+   "cô đơn"
+  ]
+ },
+ {
+  "id": "buon-trong-hoa-troi",
+  "cau": [
+   "Buồn trông ngọn nước mới sa,",
+   "Hoa trôi man mác biết là về đâu?"
+  ],
+  "canh": "Kiều ở lầu Ngưng Bích (đoạn 'buồn trông').",
+  "dung": "Không biết tương lai trôi về đâu; mông lung, bấp bênh; sắp ra trường chưa biết làm gì.",
+  "tags": [
+   "tương lai",
+   "mông lung",
+   "bấp bênh",
+   "không biết đi đâu",
+   "định hướng",
+   "lạc lối",
+   "thất nghiệp"
+  ]
+ },
+ {
+  "id": "buon-trong-noi-co",
+  "cau": [
+   "Buồn trông nội cỏ rầu rầu,",
+   "Chân mây mặt đất một màu xanh xanh."
+  ],
+  "canh": "Kiều ở lầu Ngưng Bích (đoạn 'buồn trông').",
+  "dung": "Nhìn đâu cũng một màu buồn tẻ, đơn điệu; ngày nào cũng như ngày nào.",
+  "tags": [
+   "buồn tẻ",
+   "đơn điệu",
+   "chán",
+   "một màu",
+   "lặp lại",
+   "nhàm chán"
+  ]
+ },
+ {
+  "id": "buon-trong-gio-cuon",
+  "cau": [
+   "Buồn trông gió cuốn mặt duềnh,",
+   "Ầm ầm tiếng sóng kêu quanh ghế ngồi."
+  ],
+  "canh": "Kiều ở lầu Ngưng Bích (đoạn 'buồn trông').",
+  "dung": "Linh cảm sóng gió sắp ập đến; bất an; bão tới; áp lực vây quanh.",
+  "tags": [
+   "bất an",
+   "sóng gió",
+   "bão",
+   "lo lắng",
+   "áp lực",
+   "linh cảm",
+   "sắp có chuyện"
+  ]
+ },
+ {
+  "id": "nguoi-buon-canh",
+  "cau": [
+   "Cảnh nào cảnh chẳng đeo sầu,",
+   "Người buồn cảnh có vui đâu bao giờ."
+  ],
+  "canh": "Kiều ở lầu xanh, gượng vui mà lòng buồn.",
+  "dung": "Đang buồn thì đi đâu, xem gì cũng thấy buồn; tâm trạng quyết định cảm nhận.",
+  "tags": [
+   "buồn",
+   "tâm trạng",
+   "chán",
+   "đi chơi không vui",
+   "thất tình",
+   "trầm cảm",
+   "chẳng muốn gì"
+  ]
+ },
+ {
+  "id": "vui-guong",
+  "cau": [
+   "Vui là vui gượng kẻo là,",
+   "Ai tri âm đó mặn mà với ai?"
+  ],
+  "canh": "Kiều tiếp khách ở lầu xanh.",
+  "dung": "Cười gượng, vui gượng cho qua; tiệc tùng xã giao mà không ai hiểu mình.",
+  "tags": [
+   "vui gượng",
+   "cười gượng",
+   "xã giao",
+   "tiệc tùng",
+   "không ai hiểu",
+   "cô đơn giữa đám đông",
+   "tri âm"
+  ]
+ },
+ {
+  "id": "tho-o-gio-truc",
+  "cau": [
+   "Thờ ơ gió trúc mưa mai,",
+   "Ngẩn ngơ trăm nỗi dùi mài một thân."
+  ],
+  "canh": "Kiều ở lầu xanh.",
+  "dung": "Chẳng thiết gì cảnh vật; một mình gánh trăm mối lo.",
+  "tags": [
+   "thờ ơ",
+   "ngẩn ngơ",
+   "trăm mối lo",
+   "một mình",
+   "mệt mỏi",
+   "chán nản"
+  ]
+ },
+ {
+  "id": "tinh-ruou-tan-canh",
+  "cau": [
+   "Khi tỉnh rượu lúc tàn canh,",
+   "Giật mình mình lại thương mình xót xa."
+  ],
+  "canh": "Kiều ở lầu xanh, lúc một mình.",
+  "dung": "Sau cuộc vui, tỉnh rượu, nửa đêm tự thương thân; sau tiệc chỉ còn lại mình.",
+  "tags": [
+   "tỉnh rượu",
+   "nửa đêm",
+   "thương mình",
+   "tự thương",
+   "cô đơn",
+   "sau tiệc",
+   "say",
+   "nhậu"
+  ]
+ },
+ {
+  "id": "phong-gam-ru-la",
+  "cau": [
+   "Khi sao phong gấm rủ là,",
+   "Giờ sao tan tác như hoa giữa đường?"
+  ],
+  "canh": "Kiều ở lầu xanh nhớ thời còn khuê các.",
+  "dung": "So sánh ngày xưa sung sướng với bây giờ sa sút; từ giàu sang thành lận đận.",
+  "tags": [
+   "sa sút",
+   "ngày xưa",
+   "bây giờ",
+   "so sánh",
+   "tan tác",
+   "phá sản",
+   "thất thế"
+  ]
+ },
+ {
+  "id": "mat-day-gio-dan-suong",
+  "cau": [
+   "Mặt sao dày gió dạn sương,",
+   "Thân sao bướm chán ong chường bấy thân?"
+  ],
+  "canh": "Kiều ở lầu xanh tự thương thân.",
+  "dung": "Tự trách mình đã quen chịu đựng, lì đòn; chai sạn với đời.",
+  "tags": [
+   "chai sạn",
+   "lì đòn",
+   "tự trách",
+   "mệt mỏi",
+   "dày dạn",
+   "chán đời"
+  ]
+ },
+ {
+  "id": "cho-cho-ha-cho-tan",
+  "cau": [
+   "Đã cho lấy chữ hồng nhan,",
+   "Làm cho cho hại cho tàn cho cân."
+  ],
+  "canh": "Kiều than trách con tạo.",
+  "dung": "Than trời bắt chịu khổ cho đủ; xui liên tiếp, 'tận cùng' nỗi khổ.",
+  "tags": [
+   "xui liên tiếp",
+   "than trời",
+   "số khổ",
+   "bị hành",
+   "tận cùng"
+  ]
+ },
+ {
+  "id": "kiep-phong-tran",
+  "cau": [
+   "Đã đày vào kiếp phong trần,",
+   "Sao cho sỉ nhục một lần mới thôi."
+  ],
+  "canh": "Kiều than số phận.",
+  "dung": "Đã khổ rồi mà còn bị làm nhục thêm; 'đã khổ còn khổ thêm'.",
+  "tags": [
+   "sỉ nhục",
+   "khổ",
+   "bị làm nhục",
+   "xui xẻo",
+   "than thân"
+  ]
+ },
+ {
+  "id": "hoa-troi-beo-dat",
+  "cau": [
+   "Hoa trôi bèo dạt đã đành,",
+   "Biết duyên mình, biết phận mình thế thôi."
+  ],
+  "canh": "Kiều cam chịu số phận.",
+  "dung": "Chấp nhận hoàn cảnh, biết thân biết phận; buông xuôi nhẹ nhàng.",
+  "tags": [
+   "chấp nhận",
+   "buông xuôi",
+   "biết thân biết phận",
+   "cam chịu",
+   "số phận",
+   "thôi kệ"
+  ]
+ },
+ {
+  "id": "nham-mat-dua-chan",
+  "cau": [
+   "Cũng liều nhắm mắt đưa chân,",
+   "Mà xem con tạo xoay vần đến đâu."
+  ],
+  "canh": "Kiều liều theo Sở Khanh trốn đi.",
+  "dung": "Liều một phen xem sao; đánh cược, thử vận may; nhảy việc, khởi nghiệp, all-in.",
+  "tags": [
+   "liều",
+   "đánh cược",
+   "thử vận may",
+   "khởi nghiệp",
+   "nhảy việc",
+   "all in",
+   "mạo hiểm",
+   "quyết định"
+  ]
+ },
+ {
+  "id": "ma-dua-loi",
+  "cau": [
+   "Ma đưa lối, quỷ đưa đường,",
+   "Lại tìm những chốn đoạn trường mà đi."
+  ],
+  "canh": "Kiều trốn theo Sở Khanh, sa bẫy.",
+  "dung": "Tự dưng lại đi vào chỗ khổ; quyết định sai lầm như bị ma xui quỷ khiến; lạc đường.",
+  "tags": [
+   "sai lầm",
+   "lạc đường",
+   "ma xui quỷ khiến",
+   "tự chuốc khổ",
+   "đi nhầm",
+   "dại dột"
+  ]
+ },
+ {
+  "id": "phan-mong-canh-chuon",
+  "cau": [
+   "Nghĩ mình phận mỏng cánh chuồn,",
+   "Khuôn xanh biết có vuông tròn mà hay?"
+  ],
+  "canh": "Kiều lo lắng cho tương lai.",
+  "dung": "Thấy mình nhỏ bé, mong manh, không biết tương lai có suôn sẻ không.",
+  "tags": [
+   "mong manh",
+   "nhỏ bé",
+   "lo lắng",
+   "tương lai",
+   "bấp bênh",
+   "hồi hộp"
+  ]
+ },
+ {
+  "id": "than-luon",
+  "cau": [
+   "Thân lươn bao quản lấm đầu,",
+   "Chút lòng trinh bạch từ sau xin chừa."
+  ],
+  "canh": "Kiều đành chịu khuất phục Tú Bà.",
+  "dung": "Đã lỡ lấm thì chẳng ngại lấm thêm; đành chịu làm việc mình không thích; 'thôi thì chịu'.",
+  "tags": [
+   "chịu khuất phục",
+   "đành chịu",
+   "hết cách",
+   "làm việc không thích",
+   "nhượng bộ",
+   "xin chừa"
+  ]
+ },
+ {
+  "id": "tu-ba",
+  "cau": [
+   "Thoắt trông nhờn nhợt màu da,",
+   "Ăn gì cao lớn đẫy đà làm sao!"
+  ],
+  "canh": "Tả Tú Bà.",
+  "dung": "Tả người to béo, trắng bệch (dùng đùa, cẩn thận kẻo mất lòng).",
+  "tags": [
+   "to béo",
+   "đẫy đà",
+   "tả người",
+   "trêu",
+   "ăn nhiều"
+  ]
+ },
+ {
+  "id": "so-hoa-dao",
+  "cau": [
+   "Chém cha cái số hoa đào,",
+   "Gỡ ra rồi lại buộc vào như chơi."
+  ],
+  "canh": "Kiều vừa thoát nạn lại sa vào nạn khác.",
+  "dung": "Vừa thoát khỏi rắc rối lại dính vào chuyện khác; xui tận mạng; vừa hết deadline lại có deadline mới.",
+  "tags": [
+   "xui xẻo",
+   "vòng lặp",
+   "vừa thoát lại dính",
+   "số xui",
+   "deadline",
+   "rắc rối",
+   "hết cái này tới cái kia"
+  ]
+ },
+ {
+  "id": "kiep-xua",
+  "cau": [
+   "Kiếp xưa đã vụng đường tu,",
+   "Kiếp này chẳng kẻo đền bù mới xuôi."
+  ],
+  "canh": "Kiều nghĩ về nghiệp.",
+  "dung": "Khổ quá nên nghĩ chắc kiếp trước ăn ở không tốt; tự giễu 'chắc kiếp trước mắc nợ'.",
+  "tags": [
+   "nghiệp",
+   "kiếp trước",
+   "mắc nợ",
+   "trả nợ",
+   "tự giễu",
+   "xui"
+  ]
+ },
+ {
+  "id": "som-dao-toi-man",
+  "cau": [
+   "Sớm đào tối mận lân la,",
+   "Trước còn trăng gió, sau ra đá vàng."
+  ],
+  "canh": "Thúc Sinh gần gũi Kiều rồi nảy sinh tình cảm.",
+  "dung": "Ban đầu chỉ là chơi, qua lại mãi thành thật lòng; từ bạn thành người yêu.",
+  "tags": [
+   "từ bạn thành yêu",
+   "lân la",
+   "thật lòng",
+   "hẹn hò",
+   "tình cảm",
+   "friendzone"
+  ]
+ },
+ {
+  "id": "nguoi-ve-chiec-bong",
+  "cau": [
+   "Người về chiếc bóng năm canh,",
+   "Kẻ đi muôn dặm một mình xa xôi."
+  ],
+  "canh": "Kiều tiễn Thúc Sinh về quê.",
+  "dung": "Chia tay, người ở kẻ đi, ai cũng một mình; yêu xa; tiễn người đi xa.",
+  "tags": [
+   "chia tay",
+   "yêu xa",
+   "tiễn",
+   "đi xa",
+   "một mình",
+   "sân bay",
+   "xa nhau"
+  ]
+ },
+ {
+  "id": "vang-trang-xe-doi",
+  "cau": [
+   "Vầng trăng ai xẻ làm đôi,",
+   "Nửa in gối chiếc, nửa soi dặm trường."
+  ],
+  "canh": "Kiều tiễn Thúc Sinh.",
+  "dung": "Hai người xa nhau cùng nhìn một vầng trăng; yêu xa; chia đôi nỗi nhớ.",
+  "tags": [
+   "yêu xa",
+   "trăng",
+   "nhớ",
+   "chia tay",
+   "xa nhau",
+   "trung thu",
+   "cách trở"
+  ]
+ },
+ {
+  "id": "nguoi-len-ngua",
+  "cau": [
+   "Người lên ngựa, kẻ chia bào,",
+   "Rừng phong thu đã nhuốm màu quan san."
+  ],
+  "canh": "Kiều tiễn Thúc Sinh.",
+  "dung": "Tiễn biệt mùa thu; tiễn đồng nghiệp nghỉ việc, bạn đi xa.",
+  "tags": [
+   "tiễn",
+   "chia tay",
+   "mùa thu",
+   "nghỉ việc",
+   "đi xa",
+   "tạm biệt"
+  ]
+ },
+ {
+  "id": "dam-hong-bui-cuon",
+  "cau": [
+   "Dặm hồng bụi cuốn chinh an,",
+   "Trông người đã khuất mấy ngàn dâu xanh."
+  ],
+  "canh": "Kiều tiễn Thúc Sinh.",
+  "dung": "Nhìn theo người đi đến khi khuất bóng; xe chạy mất hút.",
+  "tags": [
+   "tiễn",
+   "khuất bóng",
+   "nhìn theo",
+   "chia tay",
+   "đi xa"
+  ]
+ },
+ {
+  "id": "thiet-long-khi-o",
+  "cau": [
+   "Vì ai ngăn đón gió đông,",
+   "Thiệt lòng khi ở, đau lòng khi đi."
+  ],
+  "canh": "Kiều chia tay Thúc Sinh, vì Hoạn Thư ngăn trở.",
+  "dung": "Ở cũng khổ mà đi cũng đau; tiến thoái lưỡng nan; bị người khác ngăn cản.",
+  "tags": [
+   "khó xử",
+   "ở hay đi",
+   "tiến thoái lưỡng nan",
+   "nghỉ việc",
+   "chia tay",
+   "bị ngăn cản"
+  ]
+ },
+ {
+  "id": "tai-vach-mach-rung",
+  "cau": [
+   "Ở đây tai vách mạch rừng,",
+   "Thấy ai người cũ cũng đừng nhìn chi."
+  ],
+  "canh": "Kiều bị dặn khi làm hầu nhà Hoạn Thư.",
+  "dung": "Nhắc nhau cẩn thận lời ăn tiếng nói, chỗ đông người dễ lộ; gặp người yêu cũ thì làm ngơ.",
+  "tags": [
+   "cẩn thận",
+   "tai vách mạch rừng",
+   "bí mật",
+   "người yêu cũ",
+   "làm ngơ",
+   "văn phòng",
+   "hóng hớt"
+  ]
+ },
+ {
+  "id": "be-ngoai-thon-thot",
+  "cau": [
+   "Bề ngoài thơn thớt nói cười,",
+   "Mà trong nham hiểm giết người không dao."
+  ],
+  "canh": "Kiều nói về Hoạn Thư.",
+  "dung": "Người ngoài mặt vui vẻ, trong lòng thâm hiểm; 'khẩu phật tâm xà'; đồng nghiệp hai mặt.",
+  "tags": [
+   "hai mặt",
+   "thâm hiểm",
+   "nham hiểm",
+   "giả tạo",
+   "đồng nghiệp",
+   "khẩu phật tâm xà",
+   "đâm sau lưng"
+  ]
+ },
+ {
+  "id": "nhan-tien",
+  "cau": [
+   "Làm cho trông thấy nhãn tiền,",
+   "Cho người thăm ván bán thuyền biết tay."
+  ],
+  "canh": "Hoạn Thư tính kế trị Kiều và Thúc Sinh.",
+  "dung": "Dằn mặt, cho biết tay người phản bội; trả đũa người 'có mới nới cũ'.",
+  "tags": [
+   "dằn mặt",
+   "trả đũa",
+   "phản bội",
+   "ngoại tình",
+   "cho biết tay",
+   "ghen",
+   "trả thù"
+  ]
+ },
+ {
+  "id": "kien-mieng-chen",
+  "cau": [
+   "Lo gì việc ấy mà lo,",
+   "Kiến trong miệng chén có bò đi đâu."
+  ],
+  "canh": "Hoạn Thư nói, khi đã nắm chắc Kiều trong tay.",
+  "dung": "Mọi thứ đã trong tầm kiểm soát, không chạy đâu được; khỏi lo.",
+  "tags": [
+   "kiểm soát",
+   "chắc chắn",
+   "khỏi lo",
+   "trong tầm tay",
+   "không thoát được",
+   "tự tin"
+  ]
+ },
+ {
+  "id": "ghen-tuong-thuong-tinh",
+  "cau": [
+   "Rằng: Tôi chút phận đàn bà,",
+   "Ghen tuông thì cũng người ta thường tình."
+  ],
+  "canh": "Hoạn Thư tự bào chữa khi bị Kiều xử.",
+  "dung": "Biện minh chuyện ghen; ghen là chuyện bình thường; nhận lỗi khéo.",
+  "tags": [
+   "ghen",
+   "ghen tuông",
+   "biện minh",
+   "phụ nữ",
+   "thường tình",
+   "bào chữa",
+   "xin lỗi"
+  ]
+ },
+ {
+  "id": "chong-chung",
+  "cau": [
+   "Lòng riêng riêng những kính yêu,",
+   "Chồng chung chưa dễ ai chiều cho ai."
+  ],
+  "canh": "Hoạn Thư tự bào chữa.",
+  "dung": "Chuyện tranh giành người yêu/chồng; chia sẻ cái gì chung thì khó chiều nhau; tài nguyên chung khó chia.",
+  "tags": [
+   "chồng chung",
+   "tranh giành",
+   "ghen",
+   "tay ba",
+   "chia sẻ",
+   "ngoại tình",
+   "đồ chung"
+  ]
+ },
+ {
+  "id": "dan-ba-may-tay",
+  "cau": [
+   "Đàn bà dễ có mấy tay,",
+   "Đời xưa mấy mặt, đời này mấy gan!"
+  ],
+  "canh": "Kiều nói với Hoạn Thư ở màn báo oán.",
+  "dung": "Khen (hoặc mỉa) người phụ nữ bản lĩnh, cao tay hiếm có.",
+  "tags": [
+   "phụ nữ",
+   "bản lĩnh",
+   "cao tay",
+   "khen",
+   "mỉa mai",
+   "ghê gớm",
+   "nữ cường"
+  ]
+ },
+ {
+  "id": "tieu-thu-cung-co",
+  "cau": [
+   "Thoắt trông nàng đã chào thưa:",
+   "Tiểu thư cũng có bây giờ đến đây!"
+  ],
+  "canh": "Kiều gặp lại Hoạn Thư khi mình đã ở thế trên.",
+  "dung": "Gặp lại người từng chèn ép mình, giờ họ ở thế yếu; 'gậy ông đập lưng ông'; đổi vai.",
+  "tags": [
+   "đổi vai",
+   "gặp lại",
+   "gậy ông đập lưng ông",
+   "trả thù",
+   "sếp cũ",
+   "người từng chèn ép",
+   "quả báo"
+  ]
+ },
+ {
+  "id": "o-an-thi-net",
+  "cau": [
+   "Ở ăn thì nết cũng hay,",
+   "Nói điều ràng buộc thì tay cũng già."
+  ],
+  "canh": "Kiều nhận xét Hoạn Thư.",
+  "dung": "Khen người biết cư xử, nói năng khéo léo, lý lẽ chặt chẽ; 'cãi hay'.",
+  "tags": [
+   "khéo nói",
+   "lý lẽ",
+   "cư xử",
+   "cãi hay",
+   "thuyết phục",
+   "đàm phán"
+  ]
+ },
+ {
+  "id": "cang-cay-nghiet",
+  "cau": [
+   "Dễ dàng là thói hồng nhan,",
+   "Càng cay nghiệt lắm, càng oan trái nhiều."
+  ],
+  "canh": "Kiều tha cho Hoạn Thư.",
+  "dung": "Khuyên bao dung, đừng cay nghiệt; ác quá thì nợ oán càng nhiều.",
+  "tags": [
+   "tha thứ",
+   "bao dung",
+   "cay nghiệt",
+   "oan trái",
+   "khuyên",
+   "nhân quả"
+  ]
+ },
+ {
+  "id": "tu-hai-tuong-mao",
+  "cau": [
+   "Râu hùm, hàm én, mày ngài,",
+   "Vai năm tấc rộng, thân mười thước cao."
+  ],
+  "canh": "Từ Hải xuất hiện.",
+  "dung": "Tả người đàn ông to cao lực lưỡng, oai phong; khen anh gym, vai rộng.",
+  "tags": [
+   "đàn ông",
+   "cao to",
+   "lực lưỡng",
+   "gym",
+   "oai phong",
+   "vai rộng",
+   "khen"
+  ]
+ },
+ {
+  "id": "doi-troi-dap-dat",
+  "cau": [
+   "Đội trời đạp đất ở đời,",
+   "Họ Từ tên Hải vốn người Việt Đông."
+  ],
+  "canh": "Giới thiệu Từ Hải.",
+  "dung": "Giới thiệu người ngang tàng, bản lĩnh, không sợ ai; giới thiệu bản thân 'ngầu'.",
+  "tags": [
+   "ngang tàng",
+   "bản lĩnh",
+   "giới thiệu",
+   "ngầu",
+   "anh hùng",
+   "tự do"
+  ]
+ },
+ {
+  "id": "giang-ho-vay-vung",
+  "cau": [
+   "Giang hồ quen thói vẫy vùng,",
+   "Gươm đàn nửa gánh, non sông một chèo."
+  ],
+  "canh": "Tả Từ Hải.",
+  "dung": "Người quen tự do bay nhảy, xê dịch; dân phượt, freelancer, du mục số.",
+  "tags": [
+   "tự do",
+   "phượt",
+   "xê dịch",
+   "freelancer",
+   "du lịch",
+   "giang hồ",
+   "bay nhảy"
+  ]
+ },
+ {
+  "id": "mot-loi-da-biet",
+  "cau": [
+   "Một lời đã biết đến ta,",
+   "Muôn chung nghìn tứ cũng là có nhau."
+  ],
+  "canh": "Từ Hải cảm động vì Kiều hiểu mình.",
+  "dung": "Gặp được tri kỷ, người hiểu mình; một lời hiểu nhau quý hơn vàng bạc.",
+  "tags": [
+   "tri kỷ",
+   "hiểu nhau",
+   "tri âm",
+   "bạn thân",
+   "cảm động",
+   "tình bạn",
+   "soulmate"
+  ]
+ },
+ {
+  "id": "truong-phu-dong-long",
+  "cau": [
+   "Nửa năm hương lửa đương nồng,",
+   "Trượng phu thoắt đã động lòng bốn phương."
+  ],
+  "canh": "Từ Hải từ biệt Kiều đi lập nghiệp.",
+  "dung": "Đang yên đang lành thì chồng/người yêu muốn đi xa lập nghiệp; chí lớn không chịu ngồi yên.",
+  "tags": [
+   "đi xa",
+   "lập nghiệp",
+   "chí lớn",
+   "khởi nghiệp",
+   "chồng đi làm xa",
+   "bốn phương",
+   "đi công tác"
+  ]
+ },
+ {
+  "id": "thanh-guom-yen-ngua",
+  "cau": [
+   "Trông vời trời bể mênh mang,",
+   "Thanh gươm yên ngựa lên đàng thẳng rong."
+  ],
+  "canh": "Từ Hải lên đường.",
+  "dung": "Dứt khoát lên đường làm việc lớn; xách balo lên và đi.",
+  "tags": [
+   "lên đường",
+   "dứt khoát",
+   "xách balo",
+   "đi",
+   "khởi hành",
+   "phượt",
+   "quyết tâm"
+  ]
+ },
+ {
+  "id": "ro-mat-phi-thuong",
+  "cau": [
+   "Bao giờ mười vạn tinh binh,",
+   "Tiếng chiêng dậy đất, bóng tinh rợp đường.",
+   "Làm cho rõ mặt phi thường,",
+   "Bấy giờ ta sẽ rước nàng nghi gia."
+  ],
+  "canh": "Từ Hải hứa với Kiều.",
+  "dung": "Hứa thành công rồi mới cưới; lập nghiệp xong mới tính chuyện gia đình; hứa hẹn hoành tráng.",
+  "tags": [
+   "hứa",
+   "thành công",
+   "rồi mới cưới",
+   "lập nghiệp",
+   "chí lớn",
+   "khởi nghiệp",
+   "cưới"
+  ]
+ },
+ {
+  "id": "choc-troi-khuay-nuoc",
+  "cau": [
+   "Chọc trời khuấy nước mặc dầu,",
+   "Dọc ngang nào biết trên đầu có ai?"
+  ],
+  "canh": "Từ Hải xưng hùng một cõi.",
+  "dung": "Tự do, không ai quản; làm chủ không có sếp; ngang tàng bất cần.",
+  "tags": [
+   "tự do",
+   "không có sếp",
+   "làm chủ",
+   "ngang tàng",
+   "bất cần",
+   "tự do tài chính",
+   "freelancer"
+  ]
+ },
+ {
+  "id": "tieng-ve-sau",
+  "cau": [
+   "Làm chi để tiếng về sau,",
+   "Nghìn năm ai có khen đâu Hoàng Sào?"
+  ],
+  "canh": "Kiều khuyên Từ Hải ra hàng.",
+  "dung": "Khuyên đừng làm việc để lại tiếng xấu; nghĩ tới danh tiếng lâu dài.",
+  "tags": [
+   "danh tiếng",
+   "tiếng xấu",
+   "khuyên",
+   "hậu quả",
+   "nghĩ lâu dài",
+   "thương hiệu"
+  ]
+ },
+ {
+  "id": "mot-thac-cho-roi",
+  "cau": [
+   "Thôi thì một thác cho rồi,",
+   "Tấm lòng phó mặc trên trời dưới sông."
+  ],
+  "canh": "Kiều trẫm mình xuống sông Tiền Đường.",
+  "dung": "Buông xuôi phó mặc (dùng nhẹ nhàng, đùa kiểu 'thôi kệ, tới đâu thì tới').",
+  "tags": [
+   "buông xuôi",
+   "phó mặc",
+   "thôi kệ",
+   "bế tắc",
+   "tới đâu thì tới"
+  ]
+ },
+ {
+  "id": "nghia-nang-nghin-non",
+  "cau": [
+   "Nàng rằng: Nghĩa nặng nghìn non,",
+   "Lâm Tri người cũ chàng còn nhớ không?"
+  ],
+  "canh": "Kiều báo ân Thúc Sinh.",
+  "dung": "Nhắc người xưa có còn nhớ ân tình cũ; cảm ơn người từng giúp mình.",
+  "tags": [
+   "cảm ơn",
+   "báo ân",
+   "người cũ",
+   "nhớ không",
+   "ân tình",
+   "tri ân"
+  ]
+ },
+ {
+  "id": "kien-bo-mieng-chen",
+  "cau": [
+   "Kiến bò miệng chén chưa lâu,",
+   "Mưu sâu cũng trả nghĩa sâu cho vừa."
+  ],
+  "canh": "Kiều nói với Hoạn Thư khi báo oán.",
+  "dung": "Ai gây chuyện thì phải trả; ác giả ác báo; 'nợ' nào cũng phải trả.",
+  "tags": [
+   "quả báo",
+   "ác giả ác báo",
+   "trả nợ",
+   "trả thù",
+   "nhân quả"
+  ]
+ },
+ {
+  "id": "tim-sang-vuon-thuy",
+  "cau": [
+   "Vội sang vườn Thúy dò la,",
+   "Nhìn phong cảnh cũ nay đà khác xưa."
+  ],
+  "canh": "Kim Trọng trở lại tìm Kiều.",
+  "dung": "Quay lại chốn cũ thấy đổi khác hết; về trường cũ, quê cũ.",
+  "tags": [
+   "chốn cũ",
+   "trở lại",
+   "thay đổi",
+   "hoài niệm",
+   "về quê",
+   "trường cũ",
+   "cảnh cũ người xưa"
+  ]
+ },
+ {
+  "id": "hoa-dao-nam-ngoai",
+  "cau": [
+   "Trước sau nào thấy bóng người,",
+   "Hoa đào năm ngoái còn cười gió đông."
+  ],
+  "canh": "Kim Trọng trở lại vườn Thúy, không thấy Kiều.",
+  "dung": "Cảnh cũ còn đó, người xưa đã đi; nhớ người cũ, vắng người thương.",
+  "tags": [
+   "cảnh cũ người xưa",
+   "hoài niệm",
+   "vắng",
+   "người yêu cũ",
+   "hoa đào",
+   "tết",
+   "nhớ"
+  ]
+ },
+ {
+  "id": "sen-tan-cuc-no",
+  "cau": [
+   "Sen tàn cúc lại nở hoa,",
+   "Sầu dài ngày ngắn, đông đà sang xuân."
+  ],
+  "canh": "Thời gian trôi, Kim Trọng nhớ Kiều.",
+  "dung": "Mùa nọ qua mùa kia; buồn thì thấy ngày dài; năm hết tết đến.",
+  "tags": [
+   "thời gian",
+   "các mùa",
+   "sang xuân",
+   "tết",
+   "sầu",
+   "năm mới",
+   "chờ đợi"
+  ]
+ },
+ {
+  "id": "tuong-bay-gio",
+  "cau": [
+   "Tưởng bây giờ là bao giờ,",
+   "Rõ ràng mở mắt còn ngờ chiêm bao!"
+  ],
+  "canh": "Kiều đoàn tụ gia đình sau mười lăm năm.",
+  "dung": "Đoàn tụ, gặp lại sau bao năm mà không tin nổi; ngỡ như mơ.",
+  "tags": [
+   "đoàn tụ",
+   "gặp lại",
+   "như mơ",
+   "không tin nổi",
+   "họp lớp",
+   "về nhà",
+   "hạnh phúc"
+  ]
+ },
+ {
+  "id": "hoa-tan-lai-tuoi",
+  "cau": [
+   "Hoa tàn mà lại thêm tươi,",
+   "Trăng tàn mà lại hơn mười rằm xưa."
+  ],
+  "canh": "Kim–Kiều tái hợp.",
+  "dung": "Tái hợp, nối lại tình xưa còn đẹp hơn trước; già mà vẫn tươi; comeback ngoạn mục.",
+  "tags": [
+   "tái hợp",
+   "quay lại",
+   "comeback",
+   "càng già càng đẹp",
+   "nối lại",
+   "hồi xuân"
+  ]
+ },
+ {
+  "id": "sum-hop-truc-mai",
+  "cau": [
+   "Một nhà sum họp trúc mai,",
+   "Càng sâu nghĩa bể, càng dài tình sông."
+  ],
+  "canh": "Kết truyện, gia đình sum họp.",
+  "dung": "Gia đình đoàn viên, sum vầy; chúc gia đình hạnh phúc; tết đoàn tụ.",
+  "tags": [
+   "đoàn tụ",
+   "gia đình",
+   "sum họp",
+   "hạnh phúc",
+   "tết",
+   "chúc mừng",
+   "đám cưới"
+  ]
+ },
+ {
+  "id": "chu-trinh-ba-bay-duong",
+  "cau": [
+   "Xưa nay trong đạo đàn bà,",
+   "Chữ trinh kia cũng có ba bảy đường."
+  ],
+  "canh": "Kim Trọng nói với Kiều khi tái hợp.",
+  "dung": "Nguyên tắc cũng có nhiều cách hiểu, tùy hoàn cảnh; không nên cứng nhắc.",
+  "tags": [
+   "linh hoạt",
+   "tùy hoàn cảnh",
+   "nguyên tắc",
+   "không cứng nhắc",
+   "cảm thông",
+   "bao dung"
+  ]
+ },
+ {
+  "id": "co-khi-bien",
+  "cau": [
+   "Có khi biến, có khi thường,",
+   "Có quyền nào phải một đường chấp kinh."
+  ],
+  "canh": "Kim Trọng nói với Kiều khi tái hợp.",
+  "dung": "Lúc thường lúc biến, phải biết tùy cơ ứng biến; không thể lúc nào cũng làm đúng quy trình.",
+  "tags": [
+   "tùy cơ ứng biến",
+   "linh hoạt",
+   "quy trình",
+   "ngoại lệ",
+   "phá lệ",
+   "sáng tạo"
+  ]
+ },
+ {
+  "id": "ngon-dan-ngay-xua",
+  "cau": [
+   "Tình xưa lai láng khôn hàn,",
+   "Thong dong lại hỏi ngón đàn ngày xưa."
+  ],
+  "canh": "Kim Trọng xin nghe lại Kiều đánh đàn.",
+  "dung": "Gặp lại người xưa, nhắc lại sở thích cũ; nhờ ai đó 'diễn lại' bài tủ.",
+  "tags": [
+   "tình xưa",
+   "hoài niệm",
+   "gặp lại",
+   "bài tủ",
+   "sở thích cũ",
+   "âm nhạc"
+  ]
+ },
+ {
+  "id": "phuc-hoa-dao-troi",
+  "cau": [
+   "Sư rằng: Phúc họa đạo trời,",
+   "Cỗi nguồn cũng ở lòng người mà ra."
+  ],
+  "canh": "Sư Tam Hợp giải thích số phận Kiều.",
+  "dung": "Phúc họa do chính mình; gốc rễ mọi chuyện ở cái tâm.",
+  "tags": [
+   "nhân quả",
+   "phúc họa",
+   "lòng người",
+   "cái tâm",
+   "triết lý",
+   "tự chịu trách nhiệm"
+  ]
+ },
+ {
+  "id": "muon-su-tai-troi",
+  "cau": [
+   "Ngẫm hay muôn sự tại trời,",
+   "Trời kia đã bắt làm người có thân."
+  ],
+  "canh": "Lời kết của tác giả.",
+  "dung": "Mọi chuyện do trời định, đã làm người thì phải chịu; an ủi khi gặp chuyện không như ý.",
+  "tags": [
+   "số trời",
+   "định mệnh",
+   "an ủi",
+   "chấp nhận",
+   "thôi thì",
+   "triết lý"
+  ]
+ },
+ {
+  "id": "phong-tran-thanh-cao",
+  "cau": [
+   "Bắt phong trần phải phong trần,",
+   "Cho thanh cao mới được phần thanh cao."
+  ],
+  "canh": "Lời kết của tác giả.",
+  "dung": "Mỗi người mỗi số; trời bắt vất vả thì phải vất vả, cho sung sướng mới được sung sướng.",
+  "tags": [
+   "số phận",
+   "vất vả",
+   "mỗi người mỗi số",
+   "chấp nhận",
+   "an phận"
+  ]
+ },
+ {
+  "id": "chu-tam",
+  "cau": [
+   "Thiện căn ở tại lòng ta,",
+   "Chữ tâm kia mới bằng ba chữ tài."
+  ],
+  "canh": "Lời kết của tác giả.",
+  "dung": "Đề cao cái tâm hơn tài năng; tuyển người trọng đạo đức; khuyên sống tử tế.",
+  "tags": [
+   "cái tâm",
+   "đạo đức",
+   "tử tế",
+   "tài năng",
+   "tuyển dụng",
+   "nhân cách",
+   "khuyên",
+   "triết lý"
+  ]
+ },
+ {
+  "id": "tai-tai",
+  "cau": [
+   "Có tài mà cậy chi tài,",
+   "Chữ tài liền với chữ tai một vần."
+  ],
+  "canh": "Lời kết của tác giả.",
+  "dung": "Nhắc người giỏi đừng kiêu ngạo, cậy tài dễ gặp họa; khiêm tốn.",
+  "tags": [
+   "khiêm tốn",
+   "kiêu ngạo",
+   "cậy tài",
+   "tài năng",
+   "khuyên",
+   "tai họa",
+   "tự cao"
+  ]
+ },
+ {
+  "id": "mang-nghiep",
+  "cau": [
+   "Đã mang lấy nghiệp vào thân,",
+   "Cũng đừng trách lẫn trời gần trời xa."
+  ],
+  "canh": "Lời kết của tác giả.",
+  "dung": "Đã chọn nghề/con đường thì tự chịu, đừng than trách; 'nghiệp' nghề nghiệp.",
+  "tags": [
+   "nghiệp",
+   "tự chịu trách nhiệm",
+   "đừng than",
+   "nghề",
+   "đã chọn",
+   "OT",
+   "chấp nhận"
+  ]
+ },
+ {
+  "id": "mua-vui",
+  "cau": [
+   "Lời quê chắp nhặt dông dài,",
+   "Mua vui cũng được một vài trống canh."
+  ],
+  "canh": "Hai câu kết tác phẩm.",
+  "dung": "Khiêm tốn khi kết thúc bài viết, bài phát biểu, buổi thuyết trình; 'viết cho vui thôi'.",
+  "tags": [
+   "kết thúc",
+   "khiêm tốn",
+   "phát biểu",
+   "thuyết trình",
+   "bài viết",
+   "cho vui",
+   "cảm ơn đã nghe",
+   "kết bài"
+  ]
+ },
+ {
+  "id": "nguoi-yeu-ta-xau",
+  "cau": [
+   "Người yêu ta xấu với người,",
+   "Yêu nhau thì lại bằng mười phụ nhau."
+  ],
+  "canh": "Kiều từ chối nối lại chuyện chăn gối với Kim Trọng.",
+  "dung": "Yêu mà làm khổ nhau thì chẳng khác gì phụ nhau; vì thương nên từ chối.",
+  "tags": [
+   "từ chối",
+   "vì thương",
+   "yêu mà khổ",
+   "tình yêu",
+   "hy sinh",
+   "suy nghĩ cho người kia"
+  ]
+ },
+ {
+  "id": "tai-sinh",
+  "cau": [
+   "Tái sinh chưa dứt hương thề,",
+   "Làm thân trâu ngựa đền nghì trúc mai."
+  ],
+  "canh": "Kiều hẹn kiếp sau đền đáp Kim Trọng.",
+  "dung": "Hẹn kiếp sau trả ơn; nợ nhiều quá, kiếp này không trả hết (dùng đùa khi mắc ơn ai).",
+  "tags": [
+   "kiếp sau",
+   "trả ơn",
+   "mắc nợ",
+   "đền đáp",
+   "cảm ơn",
+   "biết ơn"
+  ]
+ },
+ {
+  "id": "thom-roi",
+  "cau": [
+   "Được rày nhờ chút thơm rơi,",
+   "Kể đã thiểu não lòng người bấy nay."
+  ],
+  "canh": "Kim Trọng nhặt được cành thoa của Kiều.",
+  "dung": "Được chút quan tâm, chút 'lộc' của người thương mà mừng rỡ; crush rep tin nhắn.",
+  "tags": [
+   "được quan tâm",
+   "crush",
+   "mừng",
+   "chút lộc",
+   "tương tư",
+   "được rep"
+  ]
+ },
+ {
+  "id": "khach-da-len-ngua",
+  "cau": [
+   "Có điều chi nữa mà ngờ,",
+   "Khách đà lên ngựa, người còn nghé theo."
+  ],
+  "canh": "Kiều nhìn theo Kim Trọng sau buổi gặp đầu.",
+  "dung": "Người đi rồi vẫn nhìn theo; tiễn khách mà lòng còn vương.",
+  "tags": [
+   "nhìn theo",
+   "lưu luyến",
+   "tiễn",
+   "crush",
+   "vương vấn"
+  ]
+ },
+ {
+  "id": "tiec-nghia-cu",
+  "cau": [
+   "Tiếc thay chút nghĩa cũ càng,",
+   "Dẫu lìa ngó ý còn vương tơ lòng."
+  ],
+  "canh": "Kiều trao duyên, vẫn còn vương vấn Kim Trọng.",
+  "dung": "Chia tay rồi mà vẫn còn vương vấn; 'đứt' mà chưa dứt.",
+  "tags": [
+   "vương vấn",
+   "người yêu cũ",
+   "chưa quên",
+   "chia tay",
+   "tiếc nuối",
+   "lưu luyến"
+  ]
+ },
+ {
+  "id": "thuong-thay-lac-loai",
+  "cau": [
+   "Thương thay thân phận lạc loài,",
+   "Dẫu sao cũng ở tay người biết sao."
+  ],
+  "canh": "Kiều ở nhà Hoạn Thư.",
+  "dung": "Phụ thuộc vào người khác, không tự quyết được; làm thuê phải theo ý chủ.",
+  "tags": [
+   "phụ thuộc",
+   "lạc loài",
+   "không tự quyết",
+   "làm thuê",
+   "bất lực",
+   "ở nhờ"
+  ]
+ },
+ {
+  "id": "noi-minh-noi-nha",
+  "cau": [
+   "Nỗi mình thêm tức nỗi nhà,",
+   "Thềm hoa một bước, lệ hoa mấy hàng!"
+  ],
+  "canh": "Kiều lên đường theo Mã Giám Sinh.",
+  "dung": "Chuyện mình chưa xong lại thêm chuyện nhà; rời nhà mà nước mắt lưng tròng.",
+  "tags": [
+   "rời nhà",
+   "khóc",
+   "chuyện nhà",
+   "áp lực",
+   "đi xa",
+   "buồn"
+  ]
+ },
+ {
+  "id": "mai-sau",
+  "cau": [
+   "Mai sau dù có bao giờ,",
+   "Đốt lò hương ấy, so tơ phím này."
+  ],
+  "canh": "Kiều dặn Thúy Vân khi trao duyên.",
+  "dung": "Dặn dò người ở lại nhớ tới mình sau này; lời gửi gắm.",
+  "tags": [
+   "dặn dò",
+   "sau này",
+   "gửi gắm",
+   "nhớ tới",
+   "kỷ niệm",
+   "chia tay"
+  ]
+ },
+ {
+  "id": "tan-suong",
+  "cau": [
+   "Trời còn để có hôm nay,",
+   "Tan sương đầu ngõ, vén mây giữa trời."
+  ],
+  "canh": "Kim Trọng gặp lại Kiều.",
+  "dung": "Mây tan trời sáng, cuối cùng cũng có ngày hôm nay; hết khổ tới sướng.",
+  "tags": [
+   "cuối cùng",
+   "hết khổ",
+   "may mắn",
+   "gặp lại",
+   "thành công",
+   "tốt nghiệp",
+   "hôm nay"
+  ]
+ },
+ {
+  "id": "tu-cong-hau-dai",
+  "cau": [
+   "Rằng: Từ công hậu đãi ta,",
+   "Chút vì việc nước mà ra phụ lòng."
+  ],
+  "canh": "Kiều hối hận vì khuyên Từ Hải hàng.",
+  "dung": "Người đối xử tốt với mình mà mình lại phụ lòng vì việc chung; áy náy.",
+  "tags": [
+   "áy náy",
+   "phụ lòng",
+   "hối hận",
+   "việc chung",
+   "khó xử"
+  ]
+ },
+ {
+  "id": "hai-van-lan-buoc",
+  "cau": [
+   "Hài văn lần bước dặm xanh,",
+   "Một vùng như thể cây quỳnh cành dao."
+  ],
+  "canh": "Kim Trọng lần đầu gặp chị em Kiều.",
+  "dung": "Nhan sắc khiến cả vùng bừng sáng; bước vào phòng ai cũng ngoái nhìn.",
+  "tags": [
+   "xinh đẹp",
+   "nổi bật",
+   "ra mắt",
+   "khen",
+   "xuất hiện"
+  ]
+ }
+]

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lẩy Kiều</title>
+<meta name="description" content="Kể chuyện của bạn, nhận về một câu Truyện Kiều vừa khít — kèm cách lẩy và bản nhại.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f5efe2; --paper: #fbf7ee; --ink: #2b2118; --muted: #74655a; --line: #e2d6c1;
+  --son: #b8322a; --son-ink: #fff; --nghe: #d99a1e; --chip: #efe4cf;
+  --serif: "Noto Serif", Georgia, serif; --sans: "Be Vietnam Pro", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1b1612; --paper: #241d17; --ink: #efe6d8; --muted: #a8998a; --line: #3a2f25;
+    --son: #e0574c; --son-ink: #1b1612; --nghe: #e6b34a; --chip: #302720;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1b1612; --paper: #241d17; --ink: #efe6d8; --muted: #a8998a; --line: #3a2f25;
+  --son: #e0574c; --son-ink: #1b1612; --nghe: #e6b34a; --chip: #302720;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+header h1 { font: 600 2.4rem/1.1 var(--serif); margin: 0; color: var(--son); letter-spacing: -.01em; }
+header p { margin: 8px 0 0; color: var(--muted); }
+.box { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-top: 24px; }
+label.q { display: block; font-weight: 600; margin-bottom: 8px; }
+textarea { width: 100%; min-height: 110px; resize: vertical; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--bg); color: var(--ink); font: inherit; padding: 12px; }
+textarea:focus, input:focus, select:focus, button:focus-visible { outline: 2px solid var(--nghe); outline-offset: 1px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.chip { border: 0; background: var(--chip); color: var(--ink); border-radius: 999px; padding: 6px 12px; font: 14px var(--sans); cursor: pointer; text-align: left; }
+.chip:hover { filter: brightness(.96); }
+.row { display: flex; gap: 10px; align-items: center; margin-top: 14px; flex-wrap: wrap; }
+.btn { border: 0; border-radius: 10px; padding: 11px 20px; font: 600 16px var(--sans); cursor: pointer; }
+.primary { background: var(--son); color: var(--son-ink); }
+.primary:disabled { opacity: .6; cursor: progress; }
+.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.mode { font-size: 14px; color: var(--muted); margin-left: auto; }
+details { margin-top: 14px; font-size: 15px; }
+summary { cursor: pointer; color: var(--muted); }
+.set { display: grid; gap: 10px; margin-top: 10px; }
+.set input, .set select { width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; }
+.note { font-size: 13px; color: var(--muted); margin: 0; }
+#status { margin-top: 20px; color: var(--muted); min-height: 1.5em; }
+#status.err { color: var(--son); }
+.sum { font: italic 1.05rem var(--serif); color: var(--muted); margin: 20px 0 0; }
+.card { background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--son); border-radius: 12px; padding: 18px 18px 14px; margin-top: 16px; }
+.card.outside { border-left-color: var(--nghe); }
+.verse { font: 1.2rem/1.75 var(--serif); margin: 0 0 10px; }
+.verse span { display: block; }
+.verse span.luc { padding-left: 1.6em; }
+.canh { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
+.card h3 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 12px 0 4px; }
+.card p { margin: 0; }
+.say { display: flex; gap: 8px; align-items: flex-start; }
+.say p { flex: 1; background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+.copy { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 8px; padding: 6px 10px; font: 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.nhai { font: italic 1.02rem/1.7 var(--serif); }
+.tag { display: inline-block; font-size: 12px; background: var(--chip); border-radius: 6px; padding: 1px 7px; margin: 2px 4px 0 0; color: var(--muted); }
+.warn { font-size: 13px; color: var(--nghe); margin-top: 8px; }
+footer { margin-top: 48px; font-size: 13px; color: var(--muted); }
+footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Lẩy Kiều</h1>
+    <p>Kể chuyện của bạn — nhận về một câu Kiều vừa khít, kèm cách nói và bản nhại.</p>
+  </header>
+
+  <section class="box">
+    <label class="q" for="sit">Chuyện gì đang xảy ra?</label>
+    <textarea id="sit" placeholder="Ví dụ: Sếp kỳ kèo mãi mới chịu tăng lương cho mình thêm ba triệu…"></textarea>
+    <div class="chips" id="examples" aria-label="Tình huống mẫu"></div>
+    <div class="row">
+      <button class="btn primary" id="go">Lẩy</button>
+      <button class="btn ghost" id="boi" title="Gieo ngẫu nhiên một câu, như bói Kiều">Bói Kiều</button>
+      <span class="mode" id="mode"></span>
+    </div>
+    <details id="settings">
+      <summary>Dùng Claude để chọn câu (tùy chọn)</summary>
+      <div class="set">
+        <p class="note">Không có key, trang vẫn chạy bằng bộ so khớp từ khóa. Có key, Claude đọc cả kho và chọn câu theo đúng tình thế, viết cách lẩy và bản nhại. Key chỉ lưu trong trình duyệt này và gửi thẳng tới api.anthropic.com.</p>
+        <input id="key" type="password" autocomplete="off" placeholder="Anthropic API key (sk-ant-…)">
+        <select id="model"></select>
+        <div class="row" style="margin-top:0"><button class="btn ghost" id="save">Lưu</button><button class="btn ghost" id="forget">Xóa key</button></div>
+      </div>
+    </details>
+  </section>
+
+  <div id="status" role="status" aria-live="polite"></div>
+  <div id="out"></div>
+
+  <footer>
+    <p>Kho hiện có <b id="count">…</b> câu Kiều chọn lọc, mỗi câu kèm cảnh trong truyện và lúc nên lẩy — xem <a href="skill/lay-kieu/kieu.json">kieu.json</a>. Chữ trong kho được soạn theo bản phổ thông; nếu thấy sai chữ, sửa thẳng file đó.</p>
+    <p>Cũng có bản <a href="skill/lay-kieu/SKILL.md">skill cho Claude</a> để lẩy Kiều ngay trong Claude Code / Claude.ai.</p>
+  </footer>
+</main>
+
+<script type="module">
+import { index, search } from "./skill/lay-kieu/matcher.js";
+
+const $ = s => document.querySelector(s);
+const store = {
+  get(k) { try { return localStorage.getItem(k) || ""; } catch { return ""; } },
+  set(k, v) { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} },
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+const EXAMPLES = [
+  "Sếp kỳ kèo mãi mới chịu tăng lương thêm ba triệu",
+  "Đồng nghiệp ngoài mặt cười nói, sau lưng nói xấu mình",
+  "Sắp ra trường mà chưa biết làm gì",
+  "Vừa thoát deadline này lại dính deadline khác",
+  "Crush rep tin nhắn sau ba ngày",
+  "Kết thúc bài thuyết trình cho khiêm tốn",
+];
+
+// Nạp agent.js (kéo SDK từ CDN) chỉ khi thật sự gọi Claude.
+const MODELS = [
+  { id: "claude-opus-5", label: "Claude Opus 5 — tinh tế nhất" },
+  { id: "claude-sonnet-5", label: "Claude Sonnet 5 — nhanh, rẻ hơn" },
+];
+
+let corpus = [], idx = [], agent = null;
+
+function verseHTML(lines) {
+  return `<p class="verse">${lines.map((l, i) => `<span class="${i % 2 === 0 ? "luc" : ""}">${esc(l)}</span>`).join("")}</p>`;
+}
+function copyBtn(text) {
+  return `<button class="copy" data-copy="${esc(text)}">Chép</button>`;
+}
+function card(e, extra = "", cls = "") {
+  return `<article class="card ${cls}">${verseHTML(e.cau)}<p class="canh">${esc(e.canh)}</p>${extra}</article>`;
+}
+
+function renderOffline(hits, q) {
+  if (!hits.length) {
+    $("#out").innerHTML = `<p class="sum">Chưa tìm được câu hợp bằng từ khóa. Thử kể cụ thể hơn (ai, chuyện gì, cảm giác ra sao) — hoặc bật Claude ở phần tùy chọn để chọn theo ý chứ không theo chữ.</p>`;
+    return;
+  }
+  $("#out").innerHTML = hits.filter(h => h.score >= hits[0].score * 0.4).slice(0, 3).map(h => card(h.entry,
+    `<h3>Lẩy khi</h3><p>${esc(h.entry.dung)}</p>` +
+    (h.why.length ? `<p style="margin-top:8px">${h.why.map(w => `<span class="tag">${esc(w)}</span>`).join("")}</p>` : "")
+  )).join("");
+}
+
+function renderAI(r) {
+  let html = r.tom_tat ? `<p class="sum">${esc(r.tom_tat)}</p>` : "";
+  html += r.chon.map(c => {
+    const say = c.cach_lay ? `<h3>Nói sao cho duyên</h3><div class="say"><p>${esc(c.cach_lay)}</p>${copyBtn(c.cach_lay)}</div>` : "";
+    const nhai = c.bien_tau ? `<h3>Bản nhại</h3><div class="say"><p class="nhai">${esc(c.bien_tau).replace(/\s*\/\s*|\n/g, "<br>")}</p>${copyBtn(c.bien_tau)}</div>` : "";
+    return card(c.entry, `<h3>Vì sao hợp</h3><p>${esc(c.vi_sao)}</p>${say}${nhai}`);
+  }).join("");
+  html += r.ngoai_kho.map(x => card({ cau: x.cau, canh: "Ngoài kho — Claude trích từ trí nhớ." },
+    `<p>${esc(x.vi_sao)}</p><p class="warn">Câu này không nằm trong kho đã soát; nên đối chiếu nguyên văn trước khi dùng.</p>`, "outside")).join("");
+  if (!r.chon.length && !r.ngoai_kho.length) html += `<p class="sum">Claude không tìm được câu nào thật hợp. Thử kể thêm chi tiết nhé.</p>`;
+  $("#out").innerHTML = html;
+}
+
+function setStatus(msg, err = false) { $("#status").textContent = msg; $("#status").className = err ? "err" : ""; }
+function updateMode() {
+  const key = store.get("layKieu.key");
+  $("#mode").textContent = key ? `Claude · ${store.get("layKieu.model") || "claude-opus-5"}` : "Offline · so khớp từ khóa";
+}
+
+async function run() {
+  const q = $("#sit").value.trim();
+  if (!q) { setStatus("Kể một chút về chuyện của bạn đã nhé."); $("#sit").focus(); return; }
+  const hits = search(idx, q, 8);
+  const key = store.get("layKieu.key");
+  if (!key) { setStatus(""); renderOffline(hits, q); return; }
+
+  $("#go").disabled = true; setStatus("Đang lật từng trang Kiều…"); $("#out").innerHTML = "";
+  try {
+    agent ??= await import("./agent.js");
+    const r = await agent.askClaude({
+      apiKey: key, model: store.get("layKieu.model") || "claude-opus-5",
+      corpus, situation: q, hints: hits.slice(0, 5).map(h => h.entry.id),
+    });
+    setStatus(""); renderAI(r);
+  } catch (e) {
+    const auth = e?.status === 401;
+    setStatus((auth ? "API key không hợp lệ. " : "Không gọi được Claude: " + (e?.message || e) + " ") + "Tạm dùng kết quả so khớp từ khóa bên dưới.", true);
+    renderOffline(hits, q);
+  } finally { $("#go").disabled = false; }
+}
+
+function boi() {
+  const e = corpus[Math.floor(Math.random() * corpus.length)];
+  setStatus("");
+  $("#out").innerHTML = `<p class="sum">Quẻ của bạn hôm nay:</p>` + card(e, `<h3>Lẩy khi</h3><p>${esc(e.dung)}</p>`);
+}
+
+async function init() {
+  $("#examples").innerHTML = EXAMPLES.map(x => `<button class="chip">${esc(x)}</button>`).join("");
+  $("#examples").addEventListener("click", ev => { if (ev.target.matches(".chip")) { $("#sit").value = ev.target.textContent; run(); } });
+  $("#go").addEventListener("click", run);
+  $("#boi").addEventListener("click", boi);
+  $("#sit").addEventListener("keydown", ev => { if (ev.key === "Enter" && (ev.metaKey || ev.ctrlKey)) run(); });
+  $("#out").addEventListener("click", async ev => {
+    const b = ev.target.closest(".copy"); if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Đã chép"; } catch { b.textContent = "Không chép được"; }
+    setTimeout(() => (b.textContent = "Chép"), 1500);
+  });
+
+  $("#model").innerHTML = MODELS.map(m => `<option value="${m.id}">${esc(m.label)}</option>`).join("");
+  $("#model").value = store.get("layKieu.model") || "claude-opus-5";
+  $("#key").value = store.get("layKieu.key");
+  $("#save").addEventListener("click", () => {
+    store.set("layKieu.key", $("#key").value.trim()); store.set("layKieu.model", $("#model").value);
+    updateMode(); setStatus($("#key").value.trim() ? "Đã lưu. Từ giờ Claude sẽ chọn câu." : "Chưa có key — vẫn dùng chế độ offline.");
+  });
+  $("#forget").addEventListener("click", () => { store.set("layKieu.key", ""); $("#key").value = ""; updateMode(); setStatus("Đã xóa key khỏi trình duyệt này."); });
+  updateMode();
+
+  try {
+    corpus = await (await fetch("skill/lay-kieu/kieu.json")).json();
+    idx = index(corpus);
+    $("#count").textContent = corpus.length;
+  } catch {
+    setStatus("Không tải được kho câu Kiều. Nếu mở file trực tiếp, hãy chạy qua một web server (xem README).", true);
+  }
+}
+init();
+</script>
+</body>
+</html>
