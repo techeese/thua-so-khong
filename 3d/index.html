@@ -373,6 +373,8 @@ button.card:active{transform:translateY(3px);box-shadow:none}
 .gcard{position:relative;margin:10px auto 6px;width:100%;min-height:236px;perspective:700px}
 .gcard .in{position:relative;width:100%;min-height:236px;transition:transform .34s steps(6);transform-style:preserve-3d}
 .gcard.flip .in{transform:rotateY(180deg)}
+.gcard .in.deal{animation:gdeal .18s steps(3)}
+@keyframes gdeal{0%{translate:0 -16px}}
 .gface{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:3px solid var(--ink);border-radius:5px;box-shadow:0 4px 0 #0008}
 .gback{background:repeating-linear-gradient(45deg,#b23a28 0 10px,#c74b30 10px 20px);display:grid;place-items:center;color:#fff;font-family:var(--font-display);font-synthesis:none;font-size:var(--f4);text-align:center}
 .gback span{background:#0006;padding:4px 10px 6px;border-radius:3px}
@@ -391,7 +393,7 @@ button.card:active{transform:translateY(3px);box-shadow:none}
 .gfront .eq .r{margin-left:auto;font-size:var(--f4)}
 .gfront .rw{display:flex;gap:10px;font-family:var(--font-body);font-size:14.5px;align-items:center}
 .stamp{position:absolute;right:10px;top:8px;transform:rotate(9deg);border:3px solid var(--tile);color:var(--tile);font-family:var(--font-display);font-synthesis:none;font-size:var(--f2);padding:0 6px 2px;border-radius:3px;background:#fff8}
-.gcard.t3 .gfront,.gcard.t4 .gfront,.gcard.t5 .gfront{animation:shine .9s steps(5) 2}
+.gcard.flip.t3 .gfront,.gcard.flip.t4 .gfront,.gcard.flip.t5 .gfront{animation:shine .9s steps(5) 2 .2s}
 @keyframes shine{50%{box-shadow:0 4px 0 #0008,0 0 0 5px var(--wall)}}
 .gcard.t4 .gfront{background:#fff6dc}
 .gcard.t5 .gfront{background:#ffe9a8}
